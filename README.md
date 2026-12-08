@@ -203,6 +203,7 @@ The moment of truth - collecting money. These platforms make it painless.
 | [Creem](https://www.creem.io/) 🌟 | Modern payment platform with developer-first approach |
 | [Paddle](https://www.paddle.com/) | Merchant of record handling tax compliance |
 | [Lemon Squeezy](https://www.lemonsqueezy.com/) | All-in-one platform for digital products |
+| [IMBA Wallet](https://imbawallet.com/) | USDT-funded virtual Visa/Mastercard cards (Apple/Google Pay), 150+ country travel eSIMs & Ed25519 API/MCP |
 
 ## Email Services
 
