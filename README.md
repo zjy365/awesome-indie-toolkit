@@ -78,6 +78,7 @@ The latest AI-powered tools that are revolutionizing how we code and build produ
 | [v0](https://v0.dev/) | Text-to-UI by Vercel powered by AI |
 | [Bolt.new](https://bolt.new/) | Create stunning apps & websites by chatting with AI |
 | [Lovable](https://lovable.dev/) | Build apps and websites by chatting with AI |
+| [FrameSprite](https://www.framesprite.com/) ([CN](https://cn.framesprite.com/)) | AI 2D game sprite and animation generator turning one character image into transparent PNG frames, GIFs, or sprite sheets |
 
 ### AI Development Assistants (VS Code Extensions)
 
