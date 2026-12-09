@@ -308,6 +308,7 @@ Ship it! Deploy your app globally in minutes with these platforms.
 |------|---------|
 | [TinyPNG](https://tinypng.com/) 🌟 | Intelligent PNG and JPEG compression |
 | [Squoosh](https://squoosh.app/) | Image compression in the browser |
+| [Photo Tool Shed](https://phototoolshed.com/) | Free browser tools to resize, crop, compress and convert images, with on-device processing |
 | [CloudConvert](https://cloudconvert.com/) | Universal file converter |
 | [Gifski](https://gif.ski/) | Convert videos to high-quality GIFs |
 | [OG Image Playground](https://og-playground.vercel.app/) | Generate Open Graph images |
