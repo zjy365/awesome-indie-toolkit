@@ -210,6 +210,7 @@ The moment of truth - collecting money. These platforms make it painless.
 |---------|----------|
 | [Resend](https://resend.com/) 🌟 | Modern email API for developers |
 | [React Email](https://react.email/) 🌟 | Build emails using React components |
+| [FairValid](https://fairvalid.com/) | Verify supplied email addresses through a web app or API; 300 monthly free credits shared with FairMatch, with paid additional use and an account required |
 
 ## Analytics
 
