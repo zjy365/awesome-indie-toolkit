@@ -395,6 +395,12 @@ Level up your development workflow with these power tools.
 | [Together.ai](https://www.together.ai/) | Open-source AI model inference |
 | [Groq](https://groq.com/) | Ultra-fast LLM inference |
 
+### Code Quality & Security
+
+| Tool | Purpose |
+|------|---------|
+| [Soloknuckle](https://github.com/z99wE/soloknuckle) | Local production-hygiene gate for AI coding agents and CI (secrets, risky commands, lint/typecheck/tests, MCP server) |
+
 ---
 
 ## 🤝 Contributing
