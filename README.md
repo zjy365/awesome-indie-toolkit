@@ -245,6 +245,7 @@ Ship it! Deploy your app globally in minutes with these platforms.
 | [Render](https://render.com/) | Unified cloud for apps and databases |
 | [GitHub Pages](https://pages.github.com/) | Free hosting for static sites |
 | [Fly.io](https://fly.io/) | Deploy apps globally in containers |
+| [AnyShare](https://anyshare.ai/) | Drop a file, folder or zip and get a shareable page in seconds, no signup needed |
 
 ## Domain Registration
 
