@@ -228,6 +228,7 @@ The moment of truth - collecting money. These platforms make it painless.
 | [Tawk.to](https://www.tawk.to/) | Free live chat software |
 | [Intercom](https://www.intercom.com/) | Complete customer service platform |
 | [Crisp](https://crisp.chat/) | Multi-channel support platform |
+| [Momentum AI Managed Agents](https://agents.needmomentum.com) | Managed 24/7 AI operators for lead response, qualification, booking, and CRM sync with human approval gates |
 
 ---
 
