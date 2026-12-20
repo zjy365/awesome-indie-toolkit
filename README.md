@@ -320,6 +320,7 @@ Ship it! Deploy your app globally in minutes with these platforms.
 | [OBS Studio](https://obsproject.com/) | Open-source recording (Windows/Mac/Linux) |
 | [Screen Studio](https://www.screen.studio/) | Professional screen recordings for Mac |
 | [Loom](https://www.loom.com/) | Quick video messages |
+| [ReMynd](https://remyndai.com) | macOS |
 
 ## URL Shortening
 
