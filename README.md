@@ -311,6 +311,7 @@ Ship it! Deploy your app globally in minutes with these platforms.
 | [CloudConvert](https://cloudconvert.com/) | Universal file converter |
 | [Gifski](https://gif.ski/) | Convert videos to high-quality GIFs |
 | [OG Image Playground](https://og-playground.vercel.app/) | Generate Open Graph images |
+| [ImageCompressor.dev](https://imagecompressor.dev/) | Free browser-based JPEG, PNG, and WebP image compression |
 
 ## Screen Recording
 
