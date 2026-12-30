@@ -200,6 +200,7 @@ The moment of truth - collecting money. These platforms make it painless.
 | Provider | Notes |
 |----------|-------|
 | [Stripe](https://stripe.com/) 🌟 | Industry-leading payment infrastructure |
+| [ChargebackDesk](https://thechargebackdesk.com/builder) | Free Stripe dispute response builder & Visa/Mastercard/Amex/Stripe reason-code library; optional filing (15% only if you win, never more than $250/dispute, $0 if you lose) |
 | [Creem](https://www.creem.io/) 🌟 | Modern payment platform with developer-first approach |
 | [Paddle](https://www.paddle.com/) | Merchant of record handling tax compliance |
 | [Lemon Squeezy](https://www.lemonsqueezy.com/) | All-in-one platform for digital products |
