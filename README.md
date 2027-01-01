@@ -227,6 +227,7 @@ The moment of truth - collecting money. These platforms make it painless.
 |---------|----------|
 | [Tawk.to](https://www.tawk.to/) | Free live chat software |
 | [Intercom](https://www.intercom.com/) | Complete customer service platform |
+| [ChatPine](https://chatpine.com/skills) | Live chat with a testable FAQ bot and a free single-site plan |
 | [Crisp](https://crisp.chat/) | Multi-channel support platform |
 
 ---
