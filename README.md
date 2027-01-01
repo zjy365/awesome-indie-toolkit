@@ -394,6 +394,7 @@ Level up your development workflow with these power tools.
 | [Replicate](https://replicate.com/) | Run ML models via API |
 | [Together.ai](https://www.together.ai/) | Open-source AI model inference |
 | [Groq](https://groq.com/) | Ultra-fast LLM inference |
+| [BotsTest AI Lab](https://ai.botstest.com/) | Free, no-signup browser 3D robotics simulator and client-side URDF/MJCF/SDF/USDA/GLB model inspector powered by WebAssembly physics (MuJoCo & Rapier3D) |
 
 ---
 
