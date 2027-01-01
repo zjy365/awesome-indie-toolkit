@@ -96,6 +96,7 @@ The latest AI-powered tools that are revolutionizing how we code and build produ
 | [Better-SaaS](https://www.better-saas.org/) (Free) | Next.js 15 starter with authentication, payments, file management, and internationalization using Shadcn UI and Drizzle |
 | [SupaStarter](https://supastarter.dev/) (Paid) | Production-ready starter for Next.js and Nuxt with comprehensive features |
 | [Shipfast](https://shipfa.st/) (Paid) | Next.js boilerplate to ship SaaS products quickly |
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync (free tier).
 
 ## Chrome Extension Development
 
